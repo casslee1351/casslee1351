@@ -1,7 +1,7 @@
 # Cassidy Lee
 
 Hi, I’m Cassidy Lee, a recent Georgia Tech grad!
-I am also a full-time data scientist for Textron Aviation ✈️
+I am also a full-time data scientist!!
 
 ![image](5989F572-32E0-4D07-AD6B-4116A55D40DD.jpeg)
 
